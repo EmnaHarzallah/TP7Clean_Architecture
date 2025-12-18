@@ -1,0 +1,9 @@
+@{
+    Layout = "_Layout";
+}
+
+<h2>Moyenne des avis pour le film @ViewBag.FilmId</h2>
+
+<p>Moyenne des notes : @ViewBag.Moyenne</p>
+
+<a action="@Url.Action("FilmsByGenre", "Film", new { clientId = 1 })">Retour aux films</a>

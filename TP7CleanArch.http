@@ -1,0 +1,6 @@
+@TP7CleanArch_HostAddress = http://localhost:5144
+
+GET {{TP7CleanArch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

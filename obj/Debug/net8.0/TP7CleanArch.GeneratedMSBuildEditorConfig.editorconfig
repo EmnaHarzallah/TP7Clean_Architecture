@@ -1,0 +1,47 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = TP7CleanArch
+build_property.RootNamespace = TP7CleanArch
+build_property.ProjectDir = C:\Users\ADMIN\TP7CleanArch\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\ADMIN\TP7CleanArch
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/ADMIN/TP7CleanArch/Views/Client/GetFilmsFavoris.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XEdldEZpbG1zRmF2b3Jpcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ADMIN/TP7CleanArch/Views/Film/AjouterAvis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmlsbVxBam91dGVyQXZpcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ADMIN/TP7CleanArch/Views/Film/Favoris.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmlsbVxGYXZvcmlzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ADMIN/TP7CleanArch/Views/Film/FilmsParGenre.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmlsbVxGaWxtc1BhckdlbnJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ADMIN/TP7CleanArch/Views/Film/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmlsbVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ADMIN/TP7CleanArch/Views/Film/Moyenne.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmlsbVxNb3llbm5lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ADMIN/TP7CleanArch/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

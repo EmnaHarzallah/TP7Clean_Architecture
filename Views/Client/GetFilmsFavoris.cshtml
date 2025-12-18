@@ -1,0 +1,29 @@
+@model IEnumerable<TP7CleanArch.Domain.Entities.Film>
+
+@{
+    Layout = "_Layout";
+}
+
+<h2>🎬 Films favoris</h2>
+
+@if (!Model.Any())
+{
+    <div style="color: gray;">
+        Aucun film favori n’a été trouvé.
+    </div>
+}
+else
+{
+    <ul>
+        @foreach (var film in Model)
+        {
+            <li>
+                <strong>@film.Titre</strong> — <em>@film.Genre</em>
+            </li>
+        }
+    </ul>
+}
+
+<hr />
+
+<a action="@Url.Action("Index", "Film")">Retour à l’accueil</a>

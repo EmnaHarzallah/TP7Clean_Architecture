@@ -1,0 +1,26 @@
+@{
+    Layout = "_Layout";
+}
+
+<h1>Bienvenue sur MovieApp</h1>
+
+<h3>Films favoris d’un client</h3>
+
+<form method="get" action="@Url.Action("Favoris", "Client")">
+    <label>Identifiant du client :</label>
+    <input type="number" name="clientId" required />
+    <button type="submit">Voir favoris</button>
+</form>
+
+<hr />
+
+<h3>Films par genre</h3>
+
+<form method="get" action="@Url.Action("FilmsParGenre", "Film")">
+    <select name="genre">
+        <option value="Action">Action</option>
+        <option value="Comedie">Comédie</option>
+        <option value="Drame">Drame</option>
+    </select>
+    <button type="submit">Voir films</button>
+</form>

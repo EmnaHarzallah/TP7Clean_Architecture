@@ -1,0 +1,18 @@
+@{
+    Layout = "_Layout";
+}
+
+@model IEnumerable<TP7CleanArch.Domain.Entities.Film>
+
+<h2>Films favoris</h2>
+
+<ul>
+    @foreach (var film in Model)
+    {
+        <li>
+            @film.Titre (@film.Genre) -
+            <a asp-action="Moyenne" asp-route-filmId="@film.Id">Voir moyenne des avis</a> |
+            <a asp-action="AjouterAvis" asp-route-filmId="@film.Id">Ajouter un avis</a>
+        </li>
+    }
+</ul>

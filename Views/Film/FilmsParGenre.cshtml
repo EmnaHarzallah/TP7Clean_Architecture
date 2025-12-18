@@ -1,0 +1,20 @@
+@{
+    Layout = "_Layout";
+}
+
+@model IEnumerable<TP7CleanArch.Domain.Entities.Film>
+
+<h2>Films par genre : @ViewBag.Genre</h2>
+
+<ul>
+    @foreach (var film in Model)
+    {
+        <li>
+            @film.Titre -
+            <a action="@Url.Action("Moyenne", "Film", new { filmId = film.Id })">Voir moyenne des avis</a> |
+            <a action="@Url.Action("AjouterAvis", "Film", new { filmId = film.Id })">Ajouter un avis</a>
+        </li>
+    }
+</ul>
+
+<a action="@Url.Action("Index", "Film")">Retour à l'accueil</a>
